@@ -43,6 +43,38 @@ IPA 检测报告<br>
 </div>
 ]]></description>
             <enclosure url="https://github.com/rskdwypy-pixel/codesign4qc-releases/releases/download/builds-arm64/mogoTools-1.5.2-arm64.zip" length="380006736" type="application/octet-stream" sparkle:edSignature="ppmOh9bq9+/NtfMGKuiQ20zMVwTUH9LmO0D+ibEb0/3CJsXp3X6zqis+UrWEn0sI9cFXwrOxL9gZAFpkJ72GDA=="/>
+            <sparkle:deltas>
+                <enclosure url="https://github.com/rskdwypy-pixel/codesign4qc-releases/releases/download/builds-arm64/mogoTools65-64.delta" sparkle:deltaFrom="64" length="104310034" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="979056" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="WBvUZhDjU9aSvy8oncDhR5WeJpxgzncM15eL07xU+5y1zVaVuCPvYLN1bc1Bfly8pK7AGaaoNmvPV3odK8gGDg=="/>
+                <enclosure url="https://github.com/rskdwypy-pixel/codesign4qc-releases/releases/download/builds-arm64/mogoTools65-63.delta" sparkle:deltaFrom="63" length="104305766" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="979056" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="Mn5J+4Uw9SjkDVg3grpQ2fQAztkIOqAFeecQMSZm+TP1M/hYDsGAk6V6HnV3N4gaqVPHfarjptIvgiEdg0xcBQ=="/>
+                <enclosure url="https://github.com/rskdwypy-pixel/codesign4qc-releases/releases/download/builds-arm64/mogoTools65-61.delta" sparkle:deltaFrom="61" length="112325062" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="979056" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="B1dzthspOpAK++vUMV137wX5tQnO3Rijq/cxSNOIBonxokq5Td6MxD/Gn2RJT9B10XqpTtHaEbvmA9CfvuGmCw=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
+            <title>1.5.1</title>
+            <pubDate>Thu, 10 Dec 2026 10:22:12 +0800</pubDate>
+            <sparkle:version>64</sparkle:version>
+            <sparkle:shortVersionString>1.5.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <enclosure url="https://github.com/rskdwypy-pixel/codesign4qc-releases/releases/download/builds-arm64/mogoTools-1.5.1-arm64.zip" length="380999776" type="application/octet-stream" sparkle:edSignature="DdYPrk8aaAw80mMCDyqvkZMebwZJkyqajxXt/8To1gAHySQSFW8v1PV0R15lxG9zccMj6cLXIadfSCFnEimXDA=="/>
+        </item>
+        <item>
+            <title>1.5</title>
+            <pubDate>Thu, 10 Dec 2026 10:21:14 +0800</pubDate>
+            <sparkle:version>63</sparkle:version>
+            <sparkle:shortVersionString>1.5</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <enclosure url="https://github.com/rskdwypy-pixel/codesign4qc-releases/releases/download/builds-arm64/mogoTools-1.5-arm64.zip" length="380987773" type="application/octet-stream" sparkle:edSignature="NAyksw6rkyctDBvh07b6RBynbHPlGZiUD+TE1fidRd3GE2rTqmiZj6B64o2YT8n2UiA3ImrIXxZIB4xwoxZZAQ=="/>
+        </item>
+        <item>
+            <title>1.4</title>
+            <pubDate>Thu, 10 Dec 2026 10:20:18 +0800</pubDate>
+            <sparkle:version>61</sparkle:version>
+            <sparkle:shortVersionString>1.4</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <enclosure url="https://github.com/rskdwypy-pixel/codesign4qc-releases/releases/download/builds-arm64/mogoTools-1.4-arm64.zip" length="360693643" type="application/octet-stream" sparkle:edSignature="lV3Bs4eJPy6mBCcg6Drx2G8XlFtlPMkeaasrxcD76UCKNOdYA348vwlPGbT1cN3zL0b9ZY6fFz+SOJEbY39BAg=="/>
         </item>
     </channel>
 </rss>
