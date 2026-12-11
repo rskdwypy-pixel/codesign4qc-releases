@@ -34,6 +34,9 @@
 </div>
 ]]></description>
             <enclosure url="https://github.com/rskdwypy-pixel/codesign4qc-releases/releases/download/builds-arm64/mogoTools-1.5.3-arm64.zip" length="380164721" type="application/octet-stream" sparkle:edSignature="zNpaD2TDIoTsP1fV8Iq8z1mspuPLbyp6WlGUvb+8i3tGexuoW074DiZyJLNvEFIMfL3Ri2A0H0FA8IYy0p3/Aw=="/>
+            <sparkle:deltas>
+                <enclosure url="https://github.com/rskdwypy-pixel/codesign4qc-releases/releases/download/builds-arm64/mogoTools66-65.delta" sparkle:deltaFrom="65" length="53894266" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="4vCFlUrRTKxALlTwaVuFjiq2skzLlsaPXOxuflFG8nJkDhNr4GKY7eURmyZvxJrv7EINc4RBlb55aKJmCyMhDw=="/>
+            </sparkle:deltas>
         </item>
         <item>
             <title>1.5.2</title>
