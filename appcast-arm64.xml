@@ -3,6 +3,29 @@
     <channel>
         <title>mogoTools</title>
         <item>
+            <title>1.5.4</title>
+            <pubDate>Fri, 11 Dec 2026 22:59:43 +0800</pubDate>
+            <sparkle:version>67</sparkle:version>
+            <sparkle:shortVersionString>1.5.4</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<div>
+本次更新修复历史版本号在部分 App 上仍只显示前 5 个的问题。<br>
+<br>
+历史版本号<br>
+• 修复：在 1.5.3 上已经打开过历史版本面板的 App（例如酷狗音乐），再次打开时仍然只有前 5 个版本号。现在会利用已有缓存继续补全，直到网页给出的版本全部显示。<br>
+• 修复：同一版本有多个构建的 App（如酷狗音乐）也能正确补全，不再中途停下。<br>
+• 这类 App 首次补全需要逐个确认版本，可能要等几分钟，请等面板上的获取提示结束；补全后再次打开直接读缓存，不再重复请求。<br>
+• 已补全的 App 再次打开不再访问网络；App 发布新版本后会自动重新获取。<br>
+</div>
+]]></description>
+            <enclosure url="https://github.com/rskdwypy-pixel/codesign4qc-releases/releases/download/builds-arm64/mogoTools-1.5.4-arm64.zip" length="380166069" type="application/octet-stream" sparkle:edSignature="7dIDQCTQYCkEYcdVBS7fwD3Ok3KrDODVfIdv1C2EGaju+uvQEviYynCAJXNy6DS8i/MKjM3BANJogdZgOg+iAg=="/>
+            <sparkle:deltas>
+                <enclosure url="https://github.com/rskdwypy-pixel/codesign4qc-releases/releases/download/builds-arm64/mogoTools67-66.delta" sparkle:deltaFrom="66" length="1229090" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="mGj7Ljbkw8tbKLOS+QHklLhcasrOm9hIXJIT9G5AQA3B4ow4KtAXaCjJ5Saage1ZiU2vGn4d6NHVm518KdQ0BA=="/>
+                <enclosure url="https://github.com/rskdwypy-pixel/codesign4qc-releases/releases/download/builds-arm64/mogoTools67-65.delta" sparkle:deltaFrom="65" length="53900874" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="BRlg0ETRMlToJP3Ihpzc/Rw7/tvHXyKY6tC4rGX4HuiYVK/CjjA53wMQy93ZvqyiC4TltoCt1TFxBlGtgH3cAw=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>1.5.3</title>
             <pubDate>Fri, 11 Dec 2026 15:17:41 +0800</pubDate>
             <sparkle:version>66</sparkle:version>
@@ -84,15 +107,6 @@ IPA 检测报告<br>
                 <enclosure url="https://github.com/rskdwypy-pixel/codesign4qc-releases/releases/download/builds-arm64/mogoTools65-63.delta" sparkle:deltaFrom="63" length="104305766" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="979056" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="Mn5J+4Uw9SjkDVg3grpQ2fQAztkIOqAFeecQMSZm+TP1M/hYDsGAk6V6HnV3N4gaqVPHfarjptIvgiEdg0xcBQ=="/>
                 <enclosure url="https://github.com/rskdwypy-pixel/codesign4qc-releases/releases/download/builds-arm64/mogoTools65-61.delta" sparkle:deltaFrom="61" length="112325062" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="979056" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="B1dzthspOpAK++vUMV137wX5tQnO3Rijq/cxSNOIBonxokq5Td6MxD/Gn2RJT9B10XqpTtHaEbvmA9CfvuGmCw=="/>
             </sparkle:deltas>
-        </item>
-        <item>
-            <title>1.5.1</title>
-            <pubDate>Thu, 10 Dec 2026 10:22:12 +0800</pubDate>
-            <sparkle:version>64</sparkle:version>
-            <sparkle:shortVersionString>1.5.1</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <enclosure url="https://github.com/rskdwypy-pixel/codesign4qc-releases/releases/download/builds-arm64/mogoTools-1.5.1-arm64.zip" length="380999776" type="application/octet-stream" sparkle:edSignature="DdYPrk8aaAw80mMCDyqvkZMebwZJkyqajxXt/8To1gAHySQSFW8v1PV0R15lxG9zccMj6cLXIadfSCFnEimXDA=="/>
         </item>
     </channel>
 </rss>
